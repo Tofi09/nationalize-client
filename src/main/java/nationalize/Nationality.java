@@ -42,15 +42,6 @@ public class Nationality {
         this.countries = countries;
     }
 
-    @Override
-    public String toString() {
-        return "Nationality{" +
-                "count=" + count +
-                ", name='" + name + '\'' +
-                ", countries=" + countries +
-                '}';
-    }
-
     public static class Country {
 
         private String countryId;
@@ -61,13 +52,6 @@ public class Nationality {
             this.probability = probability;
         }
 
-        @Override
-        public String toString() {
-            return "Country{" +
-                    "countryId='" + countryId + '\'' +
-                    ", probability=" + probability +
-                    '}';
-        }
 
         public String getCountryId() {
             return countryId;
